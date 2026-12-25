@@ -48,7 +48,7 @@ pytest-env = "^1.1.1"
 bump-pydantic = ">=0.7,<0.9"
 mkdocstrings-python = "^2.0.10"
 mkdocs-autorefs = "^1.4.5"
-griffe-pydantic = "^1.1.0"
+griffe-pydantic = "^1.4.0"
 zensical = "^0.0.73"
 
 [tool.poetry.dependencies]
